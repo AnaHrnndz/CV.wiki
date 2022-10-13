@@ -1,5 +1,3 @@
 Welcome to the CV wiki!
 
-
-https://user-images.githubusercontent.com/10198597/195137424-ac17c259-e591-4ee2-9ad1-a33674af4042.mp4
-
+[![Demo ete4](https://user-images.githubusercontent.com/10198597/195607650-00e18d9b-08aa-4dd8-84c6-26d6061c821d.png)](https://user-images.githubusercontent.com/10198597/195605416-004bc4cc-fc05-44ac-8175-7fb43e77df66.mp4)
